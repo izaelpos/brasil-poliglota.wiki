@@ -37,3 +37,5 @@ VI – Exercícios de escuta e transcrição de fala em idioma estrangeiro para 
 VII – Exercícios de interpretação e produção textual.
 
 §2º – Os cursos serão divididos em módulos de acordo com o nível de domínio do idioma.
+
+# Transformando a Ideia de Lei em Projeto de Lei na Congresso Nacional
