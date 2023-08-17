@@ -2,7 +2,7 @@ Esta página tem como objetivo apresentar um projeto de Lei para a criação de 
 
 ## Projeto de Lei Brasil Bilíngue
 
-Art. 1º – O Programa Brasil Bilíngue consiste em programa de ensino de idiomas online gratuito, com diversos recursos e ferramentas de ensino e aprendizado que objetiva conduzir o aluno à fluência em idioma estrangeiro e combater o deficit de brasileiros bilíngues e poliglotas.
+Art. 1º – O Programa Brasil Bilíngue consiste em programa de ensino de idiomas online gratuito, com diversos recursos e ferramentas de ensino e aprendizado que objetiva conduzir o aluno à fluência em idioma estrangeiro e combater o déficit de brasileiros bilíngues e poliglotas.
 
 Parágrafo único. O Programa Brasil Bilíngue não tem como objetivo substituir o ensino regular de idiomas estrangeiros componentes de matriz curricular do Ensino Básico.
 
@@ -12,9 +12,7 @@ Art. 2º – O Programa Brasil Bilíngue tem como público-alvo estudantes regul
 
 §2º – Regulamento definirá as hipóteses e critérios de participação dos trabalhadores do setor privado.
 
-Parágrafo único. Regulamo
-
-Art. 3º  - O Programa consistirá na oferta de curso online que poderão ser nos mais diversos idiomas, prioritariamente, inglês e espanhol, e outros visando promover o a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
+Art. 3º  - O Programa consistirá na oferta de curso online que poderão ser nos mais diversos idiomas, prioritariamente, inglês espanhol e francês, e outros visando promover o a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
 
 Art. 4º – Os cursos ofertados pelo Programa contarão com os recursos mais modernos e eficientes no aprendizado de idiomas.
 
