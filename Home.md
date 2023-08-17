@@ -16,7 +16,7 @@ Art. 2º – O Programa Brasil Bilíngue tem como público-alvo estudantes regul
 
 §2º – Regulamento definirá as hipóteses e critérios de participação dos trabalhadores do setor privado.
 
-Art. 3º  - O Programa consistirá na oferta de cursos online que poderão ser nos mais diversos idiomas, prioritariamente, inglês espanhol e francês, e outros visando promover o a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
+Art. 3º  - O Programa consistirá na oferta de cursos online que poderão ser nos mais diversos idiomas, inglês, espanhol e francês, prioritariamente, e outros visando promover o a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
 
 Art. 4º – Os cursos ofertados pelo Programa contarão com os recursos mais modernos e eficientes no aprendizado de idiomas.
 
@@ -26,7 +26,7 @@ I – Aulas gravadas que poderão ser revisadas a qualquer tempo;
 
 II – Aulas interativas em tempo real visando promover a prática do diálogo;
 
-III – As aulas contarão com professores nativos da língua inglesa e também com professores brasileiros, possibilitado o contato com sotaques diversos com a finalidade de aperfeiçoar a aquisição da escuta e da pronúncia;
+III – As aulas contarão com professores nativos do idioma e também com professores brasileiros, possibilitado o contato com sotaques diversos com a finalidade de aperfeiçoar a aquisição da escuta e da pronúncia;
 
 IV – Exercícios diversos para prática e aquisição de vocabulário;
 
