@@ -18,6 +18,8 @@ Art. 2º – O Programa Brasil Poliglota tem como público-alvo estudantes regul
 
 Art. 3º  - O Programa consistirá na oferta de cursos online que poderão ser nos mais diversos idiomas, inglês, espanhol e francês, prioritariamente, e outros visando promover o a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
 
+Parágrafo único. Serão ofertados cursos de idiomas dos povos originários na América Latina com o objetivo de preservá-lo e aumentar o número de falantes em geral.
+
 Art. 4º – Os cursos ofertados pelo Programa contarão com os recursos mais modernos e eficientes no aprendizado de idiomas.
 
 §1º – Os cursos ofertados pelo Programa contarão com os recursos seguintes e outros previstos em regulamento:
