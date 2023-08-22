@@ -1,16 +1,16 @@
 Num país de dimensões continentais como o Brasil e com um potencial turístico imenso, apenas 5% dos brasileiros falam inglês e apenas 1% é fluente no idioma aponta levantamento feito pela British Council. Esse déficit de falantes de idiomas estrangeiros torna-se uma barreira para o desenvolvimento acadêmico e profissional das pessoas, reduz possibilidades de experiências com pessoas de outras nacionalidades e experiências no exterior. Quem aprende um novo idioma tem uma gama enorme de oportunidades no mercado de trabalho nacional e internacional em diversas área, tem oportunidade de conseguir bolsas de estudo em diversas universidades em outros países, tanto para graduação como pós-graduação, tem oportunidade de conhecer e se comunicar com pessoas de outros lugares. A possibilidade de internacionalizar o ensino, a ciência e a tecnologia só contribui com o desenvolvimento do país e um dos pré-requisitos para que isso aconteça é o aprendizado de idiomas. Diante desta demanda tão importante de formação em idiomas estrangeiros no nosso país que venho apresentar, nas páginas que se seguem, um texto de projeto de lei intitulado **Brasil Bilíngue** e peço o apoio de todos e todas com ideias para melhorar o projeto e divulgá-lo. Vamos abrir o debate sobre o ensino e aprendizado de idiomas no Brasil! E cobrar do poder público a criação, e aprovação do projeto de lei e implementação do programa.
 
-# Programa Brasil Bilíngue
+# Programa Brasil Poliglota
 
 Esta página tem como objetivo apresentar um projeto de Lei para a criação de um Programa de Ensino de Idiomas Estrangeiros. De início, vale ressaltar que não é uma tarefa tão simples definir o público alvo quanto se trata dos trabalhadores por se tratar de grupo muito heterogêneo sendo composto por trabalhadores informais sem carteira assinada, empregados, diaristas, empregadas domésticas, motoristas, dentre muitos outros. Surge a questão: Como identificar com segurança a situação de trabalho para fins de matrícula no curso? O seguimento Estudantes e Servidores é de fácil identificação devido ao vínculo jurídico. Por isso, está posta a discussão sobre estas questões para que possamos avançar no texto do projeto de Lei. Além da questão dos trabalhadores, precisamos ampliar o texto com mais recursos e aspectos necessários a este programa. Nesse sentido, gostaria de contar com o apoio de todos e todas que desejarem contribuir melhorando o texto de Lei aqui disponibilizado e enviando ideias e questionamentos para o e-mail brasilbilingue2023@gmail.com.
 
-## Projeto de Lei Brasil Bilíngue
+## Projeto de Lei Brasil Poliglota
 
-Art. 1º – O Programa Brasil Bilíngue consiste em programa de ensino de idiomas online gratuito, com diversos recursos e ferramentas de ensino e aprendizado que objetiva conduzir o aluno à fluência em idioma estrangeiro e combater o déficit de brasileiros bilíngues e poliglotas.
+Art. 1º – O Programa Brasil Poliglota e consiste em programa de ensino de idiomas online gratuito, com diversos recursos e ferramentas de ensino e aprendizado que objetiva conduzir o aluno à fluência em idioma estrangeiro e combater o déficit de brasileiros bilíngues e poliglotas.
 
-Parágrafo único. O Programa Brasil Bilíngue não tem como objetivo substituir o ensino regular de idiomas estrangeiros componentes de matriz curricular do Ensino Básico.
+Parágrafo único. O Programa Brasil Poliglota não tem como objetivo substituir o ensino regular de idiomas estrangeiros componentes de matriz curricular do Ensino Básico.
 
-Art. 2º – O Programa Brasil Bilíngue tem como público-alvo estudantes regularmente matriculados em escola do ensino básico ou ensino superior, da graduação à pós-graduação e trabalhadores.
+Art. 2º – O Programa Brasil Poliglota tem como público-alvo estudantes regularmente matriculados em escola do ensino básico ou ensino superior, da graduação à pós-graduação e trabalhadores.
 
 §1º – Os servidores públicos farão parte do público-alvo enquanto trabalhadores do setor público.
 
