@@ -40,7 +40,7 @@ VII – Exercícios de interpretação e produção textual.
 
 §2º – Os cursos serão divididos em módulos de acordo com o nível de domínio do idioma.
 
-§3º - Ao final do curso, será ofertado um teste de proficiência com reconhecimento internacional.
+§3º - Ao final do curso, serão ofertados testes de proficiência com reconhecimento internacional.
 
 # Transformando a Ideia de Lei em Projeto de Lei na Congresso Nacional
 
