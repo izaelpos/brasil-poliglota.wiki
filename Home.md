@@ -40,6 +40,8 @@ VII – Exercícios de interpretação e produção textual.
 
 §2º – Os cursos serão divididos em módulos de acordo com o nível de domínio do idioma.
 
+§3º - Ao final do curso, será ofertado um teste de proficiência com reconhecimento internacional.
+
 # Transformando a Ideia de Lei em Projeto de Lei na Congresso Nacional
 
 Uma vez tendo a minuta da Lei pronta, como transformá-la em Projeto de Lei para que se inicie o ciclo legislativo no Congresso Nacional até a sua aprovação?
