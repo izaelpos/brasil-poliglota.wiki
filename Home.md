@@ -6,29 +6,29 @@ Esta página tem como objetivo apresentar um projeto de Lei para a criação de 
 
 ## Projeto de Lei Brasil Poliglota
 
-Art. 1º – O Programa Brasil Poliglota e consiste em programa de ensino de idiomas online gratuito, com diversos recursos e ferramentas de ensino e aprendizado que objetiva conduzir o aluno à fluência em idioma estrangeiro e combater o déficit de brasileiros bilíngues e poliglotas.
+Art. 1º – O Programa Brasil Poliglota consiste em programa de ensino de idiomas online gratuito, com diversos recursos e ferramentas de ensino e aprendizado que objetiva conduzir o aluno à fluência em idioma estrangeiro e combater o deficit de brasileiros bilíngues e poliglotas.
 
-Parágrafo único. O Programa Brasil Poliglota não tem como objetivo substituir o ensino regular de idiomas estrangeiros componentes de matriz curricular do Ensino Básico.
+Parágrafo único. Este programa não tem como objetivo substituir o ensino regular de idiomas estrangeiros componentes de matriz curricular do Ensino Básico.
 
-Art. 2º – O Programa Brasil Poliglota tem como público-alvo estudantes regularmente matriculados em escola do ensino básico ou ensino superior, da graduação à pós-graduação e trabalhadores.
+Art. 2º – O Programa Brasil Poliglota tem como público-alvo estudantes regularmente matriculados em escolas do ensino básico ou ensino superior, da graduação à pós-graduação e trabalhadores.
 
 §1º – Os servidores públicos farão parte do público-alvo enquanto trabalhadores do setor público.
 
-§2º – Regulamento definirá as hipóteses e critérios de participação dos trabalhadores do setor privado.
+§2º – Regulamento definirá as hipóteses e critérios para participação dos trabalhadores do setor privado.
 
-Art. 3º  - O Programa consistirá na oferta de cursos online que poderão ser nos mais diversos idiomas, inglês, espanhol e francês, prioritariamente, e outros visando promover o a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
+Art. 3º  - O Programa consistirá em oferta de cursos online que poderão ser nos mais diversos idiomas, prioritariamente, inglês, espanhol e francês, e outros visando promover a comunicação e relacionamento entre brasileiros e pessoas de todo mundo dando prioridade aos idiomas falados por países de onde venham maior número de visitantes ao Brasil e, idiomas falados por países que mantenham relações internacionais relevantes.
 
 Parágrafo único. Serão ofertados cursos de idiomas dos povos originários na América Latina com o objetivo de preservá-lo e aumentar o número de falantes em geral.
 
 Art. 4º – Os cursos ofertados pelo Programa contarão com os recursos mais modernos e eficientes no aprendizado de idiomas.
 
-§1º – Os cursos ofertados pelo Programa contarão com os recursos seguintes e outros previstos em regulamento:
+§1º – Os cursos ofertados contarão com os recursos seguintes e outros previstos em regulamento:
 
 I – Aulas gravadas que poderão ser revisadas a qualquer tempo;
 
 II – Aulas interativas em tempo real visando promover a prática do diálogo;
 
-III – As aulas contarão com professores nativos do idioma e também com professores brasileiros, possibilitado o contato com sotaques diversos com a finalidade de aperfeiçoar a aquisição da escuta e da pronúncia;
+III – As aulas contarão com professores nativos do idioma estrangeiro e também com professores brasileiros, possibilitado o contato com sotaques diversos com a finalidade de aperfeiçoar a aquisição da escuta e da pronúncia;
 
 IV – Exercícios diversos para prática e aquisição de vocabulário;
 
@@ -45,6 +45,22 @@ VII – Exercícios de interpretação e produção textual.
 §4º – Ao final de cada módulo, será conferido um certificado ao aluno.
 
 §5 – Ao final do curso, será ofertada uma variedade de testes de proficiência de reconhecimento internacional.
+
+Art. 5º – Será definido um número de bolsas integrais para graduação e pós-graduação no exterior, de acordo com disponibilidade orçamentária, que serão distribuídas por estado membro da federação para os alunos concluintes dos cursos do Programa Brasil Poliglota.
+
+§1º – O acesso às bolsas que de trata o Caput se dará mediante prova que avaliará a fluência no idioma do país para o qual se destina a bolsa e poderá avaliar outros conhecimentos.
+
+§2º – O interessado poderá realizar a prova quantas vezes desejar ao logo de suas edições desde já tenha feito e concluído um curso do Programa Brasil Poliglota referente ao idioma do país estrangeiro ao qual se destina a vaga.
+
+§3° – As bolsas as a que se referem o Caput são disponíveis a todos os seguimentos dos públicos-alvo sem distinção de classe para todos as modalidades de cursos oferecidos sejam eles graduação ou pós-graduação.
+
+Art. 6º – Ao servidor público contemplado com bolsa de qualquer modalidade de curso ofertada será garantido o afastamento para estudo no exterior pelo tempo necessário à total conclusão do curso com direito à remuneração total.
+
+§1° - Contar-se-á, para fins de tempo de serviço, o tempo do afastamento previsto no Caput.
+
+§2° - O servidor terá três meses para retornar ao exercício do cargo a partir da conclusão definitiva do curso.
+
+Art.7° - Esta lei entra em vigor na data de sua publicação.
 
 # Transformando a Ideia de Lei em Projeto de Lei na Congresso Nacional
 
